@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Module 9 – JS Async & DOM</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Module 9: JavaScript Async &amp; DOM</h1>
+        <p class="subtitle">Theory + Live Demos — Part A &amp; Part B</p>
+    </header>
+
+    <main>
+
+        <!--Execution Context -->
+
+        <section>
+            <h2>1. Execution Context</h2>
+
+            <p>
+                Execution Context is the environment where JavaScript code executes.
+                It has two types:
+                Global Execution Context and Function Execution Context.
+            </p>
+
+            <button id="executionBtn">
+                Run Execution Context Example
+            </button>
+
+            <p id="executionOutput"></p>
+        </section>
+
+        <!--Event Loop Section -->
+
+        <section>
+            <h2>2. Event Loop</h2>
+
+            <p>
+                Event Loop manages asynchronous tasks between
+                Call Stack and Callback Queue.
+            </p>
+
+            <button id="eventLoopBtn">
+                Run Event Loop Example
+            </button>
+
+            <p id="eventLoopOutput"></p>
+        </section>
+
+        <!-- setTimeout & setInterval Section -->
+
+        <section>
+            <h2>3. setTimeout() & setInterval()</h2>
+
+            <button id="helloBtn">
+                Print Hello World
+            </button>
+
+            <p id="helloOutput"></p>
+
+            <h3>Digital Clock</h3>
+
+            <div id="clock"></div>
+        </section>
+
+
+        <!-- Callback Function Section -->
+
+        <section>
+            <h2>4. Callback Function</h2>
+
+            <p>
+                A callback function is a function passed into another function as an argument.
+            </p>
+
+            <button id="callbackBtn">
+                Run Callback Example
+            </button>
+
+            <p id="callbackOutput"></p>
+
+
+            <!-- Promise Section -->
+            <section>
+                <h2>5. Promise</h2>
+
+                <p>
+                    A Promise is an object representing the eventual completion or failure of an asynchronous operation.
+                </p>
+
+                <button id="promiseBtn">
+                    Run Promise Example
+                </button>
+
+                <p id="promiseOutput"></p>
+            </section>
+
+
+
+            <!-- Async/Await Section -->
+
+            <section>
+                <h2>6. Async/Await</h2>
+
+                <p>
+                    Async/Await is a syntactic sugar built on top of Promises, making asynchronous code look and behave
+                    like synchronous code.
+                </p>
+
+                <button id="asyncBtn">
+                    Run Async/Await Example
+                </button>
+
+                <p id="asyncOutput"></p>
+
+
+            </section>
+    </main>
+
+    <footer>
+        <p>Module 9 Assignment · JavaScript Async &amp; DOM Manipulation</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
